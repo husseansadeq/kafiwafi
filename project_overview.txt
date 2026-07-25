@@ -1,0 +1,100 @@
+---
+
+## 🎮 13 Operational Modes
+
+| Mode | Purpose | Sections |
+|------|---------|----------|
+| `complete_topic` | Full 21-section chapter | 21 |
+| `quick_review` | Emergency + treatment only | 4 |
+| `board_review` | High-yield + MCQs | 7 |
+| `consultant_level` | Controversies + edge cases | 10 |
+| `emergency_icu` | ABCDE + stabilization | 7 |
+| `drug_monograph` | Complete drug profile | 11 |
+| `procedure_guide` | Step-by-step procedures | 8 |
+| `comparison` | Disease comparison | 5 |
+| `evidence_guideline` | Guideline comparison | 6 |
+| `source_locked_coverage` | 100% source fidelity | 5 |
+| `author_textbook` | Textbook chapter writing | 15 |
+| `patient_education` | Simplified for patients | 6 |
+| `student_resident` | Learning-focused | 12 |
+
+---
+
+## 📚 21 Section Architecture
+
+1. **Opening Protocol** — Bismillah + dedication
+2. **Opening Act** — Clinical vignette
+3. **Identity & History** — Naming + eponyms
+4. **Epidemiology** — Global + regional stats
+5. **Normal Before Disease** — Physiology baseline
+6. **Classification** — Phenotypes + endotypes
+7. **Pathogenesis** — Mechanisms (IL-4, IL-5, IL-13)
+8. **Clinical Manifestations** — Symptoms + signs
+9. **Emergency Layer** — Status asthmaticus, etc.
+10. **Investigations** — Labs, imaging, PFTs
+11. **Differential Diagnosis** — DDx with discriminators
+12. **Risk Stratification** — Scores + prognostication
+13. **Treatment Strategy** — Stepwise approach
+14. **Medication Intelligence** — Dosing + adjustments
+15. **Procedures** — Intubation, thoracentesis, etc.
+16. **Special Populations** — Pregnancy, elderly, pediatrics
+17. **Complications** — Short + long term
+18. **Evidence & Guidelines** — GINA, GOLD, etc.
+19. **Future Medicine** — Biologics, precision medicine
+20. **Board Learning** — High-yield + memory anchors
+21. **Communication** — Patient counseling
+22. **Final Audit** — 10-check validation
+
+---
+
+## 🛡️ Safety Engine
+
+### 16 Emergency Types Detected
+- Cardiac arrest
+- Shock (all types)
+- Sepsis / Septic shock
+- Anaphylaxis
+- Stroke
+- Myocardial infarction
+- Respiratory failure
+- DKA
+- Hyperkalemia
+- Status asthmaticus
+- Tension pneumothorax
+- Upper GI bleed
+- Acute kidney injury
+- Thyroid storm
+- Malignant hyperthermia
+- Acute adrenal crisis
+
+### Drug Safety Checks
+- Contraindications (18 test cases)
+- Drug interactions (warfarin + NSAID + SSRI)
+- Dose validation (pediatric overdose detection)
+- Renal/hepatic adjustments
+
+---
+
+## 🤖 AI Clients
+
+| Client | Purpose | Fallback Order |
+|--------|---------|---------------|
+| Gemini | Primary generation | 1st |
+| DeepSeek | Fallback + reasoning | 2nd |
+| Kimi | Synthesis + Arabic | 3rd |
+
+---
+
+## 🧪 Testing
+
+| Test Suite | Tests | Focus |
+|------------|-------|-------|
+| Unit | 50+ | Individual components |
+| Integration | 30+ | Component interactions |
+| Safety | 40+ | Patient safety critical |
+| Arabic | 30+ | RTL + bilingual |
+| Performance | 30+ | Speed + memory benchmarks |
+
+**Run tests:**
+```bash
+pytest tests/ -v

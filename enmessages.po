@@ -1,0 +1,5 @@
+# English translations (default)
+msgid ""
+msgstr ""
+"Project-Id-Version: Al-Kafi Al-Wafi 1.0\n"
+"Language: en\n"

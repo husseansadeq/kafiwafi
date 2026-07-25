@@ -1,0 +1,20 @@
+# Arabic translations
+msgid ""
+msgstr ""
+"Project-Id-Version: Al-Kafi Al-Wafi 1.0\n"
+"Language: ar\n"
+
+msgid "Generate"
+msgstr "توليد"
+
+msgid "Topic"
+msgstr "الموضوع"
+
+msgid "Emergency"
+msgstr "طوارئ"
+
+msgid "Treatment"
+msgstr "العلاج"
+
+msgid "Loading"
+msgstr "جاري التحميل"

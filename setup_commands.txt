@@ -1,0 +1,5 @@
+## 🚀 Setup
+
+```bash
+gh repo create al-kafi-al-wafi --public
+git push origin main
